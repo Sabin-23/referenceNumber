@@ -9,7 +9,7 @@ document.addEventListener('DOMContentLoaded', () => {
 async function insertData(reference, initials, subject, address, clientName, year){
     const payload = {reference, initials, subject, address, clientName, year};
 
-    const response = await fetch('https://referencenumber-2b696.containers.snapdeploy.app/insert',{
+    const response = await fetch('https://referencenumber-bw2p.onrender.com/insert',{
         method:'POST',
         headers:{'Authorization': `Bearer ${token}`,'Content-Type': 'application/json' },
         body: JSON.stringify(payload) 
