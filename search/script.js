@@ -18,7 +18,7 @@ searchbtn.addEventListener('click', function(){
 
 async function searchTable(name){
     try{
-        const response = await fetch(`https://referencenumber.onrender.com/search?name=${name}`,{
+        const response = await fetch(`https://referencenumber-2b696.containers.snapdeploy.app/search?name=${name}`,{
             headers: {
             'Authorization': `Bearer ${token}`
             }
@@ -69,7 +69,7 @@ function renderTable(data){
 }
 
 async function downloadExcel() {
-    const response = await fetch('https://referencenumber.onrender.com/export', {
+    const response = await fetch('https://referencenumber-2b696.containers.snapdeploy.app/export', {
         headers: {
             'Authorization': `Bearer ${token}`
         }
